@@ -42,11 +42,11 @@ function App() {
         <div>{/* <ParentComponent /> */}</div>
         <div>{/* <ContextApiComponent /> */}</div>
         <div>{/* <Arrayhandling /> */}</div>
-        <div>
+        {/* <div>
           <BrowserRouter>
             <ReactRouterRoutes />
           </BrowserRouter>
-        </div>
+        </div>*/}
         <div>
           <Icrement />
           <Decrement />
