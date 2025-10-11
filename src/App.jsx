@@ -17,6 +17,7 @@ import ReactRouterRoutes from "./ReactRouterDom/ReactRouterRoutes";
 import { BrowserRouter } from "react-router-dom";
 import Icrement from "./HigherOrderComponent/Icrement";
 import Decrement from "./HigherOrderComponent/decrement";
+import Apidata from "./redux-toolkit_with_AsynkThunk/Apidata/Apidata";
 function App() {
   return (
     <>
@@ -47,9 +48,12 @@ function App() {
             <ReactRouterRoutes />
           </BrowserRouter>
         </div>*/}
-        <div>
+        {/* <div>
           <Icrement />
           <Decrement />
+        </div> */}
+        <div>
+          <Apidata />
         </div>
       </div>
     </>
