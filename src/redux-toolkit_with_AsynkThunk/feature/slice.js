@@ -1,6 +1,14 @@
-import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
+import { createAsyncThunk, createSlice, nanoid } from "@reduxjs/toolkit";
 
 const initialState = {
+  todo: [
+    {
+      id: nanoid(),
+      name: "demo",
+      title: "my title",
+      description: "my description",
+    },
+  ],
   data: [],
   isloading: false,
   isError: null,
@@ -15,7 +23,21 @@ export const fetchTodo = createAsyncThunk("fetchTodo", async () => {
 const todoSlice = createSlice({
   name: "todo",
   initialState,
-  reducers: {},
+  reducers: {
+    addTodo: (state, action) => {
+      //   let data = action.payload;
+      let { name, title, description } = action.payload;
+      let newTodo = { id: nanoid(), name, title, description };
+      state.todo.push(newTodo);
+    },
+    deleteTodo: (state, action) => {
+      let id = action.payload;
+      state.todo = state.todo.filter((item) => item.id !== id);
+    },
+    removeTodo: (state) => {
+      state.todo = [];
+    },
+  },
   extraReducers: (builder) => {
     builder.addCase(fetchTodo.rejected, (state, action) => {
       state.isloading = true;
@@ -31,5 +53,5 @@ const todoSlice = createSlice({
     });
   },
 });
-
+export const { addTodo, deleteTodo, removeTodo } = todoSlice.actions;
 export default todoSlice.reducer;

@@ -18,6 +18,7 @@ import { BrowserRouter } from "react-router-dom";
 import Icrement from "./HigherOrderComponent/Icrement";
 import Decrement from "./HigherOrderComponent/decrement";
 import Apidata from "./redux-toolkit_with_AsynkThunk/Apidata/Apidata";
+import Add_Remove_delete_todo from "./redux-toolkit_with_AsynkThunk/reduxToolkitAllFunctionality/Add_Remove_delete_todo";
 function App() {
   return (
     <>
@@ -53,6 +54,7 @@ function App() {
           <Decrement />
         </div> */}
         <div>
+          <Add_Remove_delete_todo />
           <Apidata />
         </div>
       </div>
