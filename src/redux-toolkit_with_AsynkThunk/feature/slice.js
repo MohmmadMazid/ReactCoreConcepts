@@ -49,7 +49,8 @@ const todoSlice = createSlice({
     });
     builder.addCase(fetchTodo.fulfilled, (state, action) => {
       state.data = action.payload;
-      (state.isloading = false), (state.isError = null);
+      state.isloading = false;
+      state.isError = null;
     });
   },
 });

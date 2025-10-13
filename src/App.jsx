@@ -19,6 +19,7 @@ import Icrement from "./HigherOrderComponent/Icrement";
 import Decrement from "./HigherOrderComponent/decrement";
 import Apidata from "./redux-toolkit_with_AsynkThunk/Apidata/Apidata";
 import Add_Remove_delete_todo from "./redux-toolkit_with_AsynkThunk/reduxToolkitAllFunctionality/Add_Remove_delete_todo";
+import CounterComponentA from "./customHooks/counterComponentA";
 function App() {
   return (
     <>
@@ -41,7 +42,9 @@ function App() {
         <div>{/* <ListingStateUp></ListingStateUp> */}</div>
         <div>{/* <FromHandling /> */}</div>
         {/* this below component for using react.memo */}
-        <div>{/* <ParentComponent /> */}</div>
+        {/* <div>
+          <ParentComponent />
+        </div> */}
         <div>{/* <ContextApiComponent /> */}</div>
         <div>{/* <Arrayhandling /> */}</div>
         {/* <div>
@@ -53,9 +56,16 @@ function App() {
           <Icrement />
           <Decrement />
         </div> */}
-        <div>
+        {/* <div>
           <Add_Remove_delete_todo />
           <Apidata />
+        </div> */}
+
+        {/* 
+        coustem hook functionality
+         */}
+        <div>
+          <CounterComponentA />
         </div>
       </div>
     </>

@@ -37,7 +37,7 @@ const ParentComponent = () => {
       <ChildComponent count={count} />
       {/* this will re-render the child component */}
       {/* because when the props will change then the child component will re-renderd */}
-      <ChildComponent count={count} />
+      {/* <ChildComponent count={count} /> */}
       {/* this will not re-render the child component because we are notpassing any data o the child component */}
     </div>
   );
