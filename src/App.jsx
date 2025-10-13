@@ -20,6 +20,9 @@ import Decrement from "./HigherOrderComponent/decrement";
 import Apidata from "./redux-toolkit_with_AsynkThunk/Apidata/Apidata";
 import Add_Remove_delete_todo from "./redux-toolkit_with_AsynkThunk/reduxToolkitAllFunctionality/Add_Remove_delete_todo";
 import CounterComponentA from "./customHooks/counterComponentA";
+import Loginform from "./customeHookForHandlingFormData/Loginform";
+import SignUPform from "./customeHookForHandlingFormData/SignUPform";
+import ApicallComponent from "./customHookForFetchingData/ApicallComponent";
 function App() {
   return (
     <>
@@ -64,8 +67,13 @@ function App() {
         {/* 
         coustem hook functionality
          */}
-        <div>
+        {/* <div>
           <CounterComponentA />
+        </div> */}
+        <div>
+          {/* <Loginform /> */}
+          {/* <SignUPform /> */}
+          <ApicallComponent />
         </div>
       </div>
     </>
