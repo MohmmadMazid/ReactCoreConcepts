@@ -9,7 +9,13 @@ import store from "./redux-toolkit_with_AsynkThunk/store/store.js";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <Auth0Provider>
+    <Auth0Provider
+      domain="dev-5eoi8ebebbqt4ozl.us.auth0.com"
+      clientId="xIDJncUa0RMIQZEHmhiixcD7ZCKHmXdm"
+      authorizationParams={{
+        redirect_uri: window.location.origin,
+      }}
+    >
       <Provider store={store}>
         <App />
       </Provider>

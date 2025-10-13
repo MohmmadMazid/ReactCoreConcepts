@@ -23,6 +23,7 @@ import CounterComponentA from "./customHooks/counterComponentA";
 import Loginform from "./customeHookForHandlingFormData/Loginform";
 import SignUPform from "./customeHookForHandlingFormData/SignUPform";
 import ApicallComponent from "./customHookForFetchingData/ApicallComponent";
+import AuthComponent from "./Auth0Athentication/AuthComponent";
 function App() {
   return (
     <>
@@ -73,7 +74,11 @@ function App() {
         <div>
           {/* <Loginform /> */}
           {/* <SignUPform /> */}
-          <ApicallComponent />
+          {/* <ApicallComponent /> */}
+        </div>
+        <div>
+          {/* Auth0 for authentication and authorization */}
+          <AuthComponent />
         </div>
       </div>
     </>
