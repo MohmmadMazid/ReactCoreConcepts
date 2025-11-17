@@ -2,7 +2,7 @@ import React, { useCallback, useState } from "react";
 import ComponentForCallback from "./contextApi/ComponentForCallback";
 // import Usestate from "./UseState";
 function UseCallback() {
-  const [count, setCount] = useState(0);
+  let [count, setCount] = useState(0);
   const [val, setVal] = useState(1);
 
   const handleCount = () => {
@@ -25,7 +25,7 @@ function UseCallback() {
   // now using the call back function
   const multipl = useCallback(() => {
     console.log("comopo runing");
-    return count * 5;
+    return (count = count * 10);
   }, [count]);
   // console.log("value of mulitply is  = ", multipl());
 
@@ -33,7 +33,8 @@ function UseCallback() {
     <>
       <div>
         UseCallback use for moized the function and prevet from unnecessary
-        re-rendering
+        re-rendering of functon and prevent to make different-different
+        reference of the function
       </div>
       <ComponentForCallback multipl={multipl} />
       <div>

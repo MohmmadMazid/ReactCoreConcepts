@@ -1,5 +1,5 @@
 import React from "react";
-
+import { memo } from "react";
 const ChildComponent = ({ count }) => {
   console.log("child component re-renderd");
   return (
@@ -12,4 +12,5 @@ const ChildComponent = ({ count }) => {
   );
 };
 
-export default React.memo(ChildComponent);
+// export default React.memo(ChildComponent);
+export default memo(ChildComponent);

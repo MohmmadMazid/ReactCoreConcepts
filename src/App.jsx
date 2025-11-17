@@ -42,8 +42,11 @@ function App() {
             name={"mazid mansury"}
             email={"mazidmansury50000@gamil.com"}
           /> */}
+          {/* <ParentComponent /> */}
         </div>
-        <div>{/* <ListingStateUp></ListingStateUp> */}</div>
+        <div>
+          <ListingStateUp></ListingStateUp>
+        </div>
         <div>{/* <FromHandling /> */}</div>
         {/* this below component for using react.memo */}
         {/* <div>
@@ -78,7 +81,7 @@ function App() {
         </div>
         <div>
           {/* Auth0 for authentication and authorization */}
-          <AuthComponent />
+          {/* <AuthComponent /> */}
         </div>
       </div>
     </>

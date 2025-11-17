@@ -4,7 +4,9 @@ function ComponentForCallback({ multipl }) {
   console.log("component is re-rendering ");
   return (
     <>
-      <div>ComponentForCallback {multipl()}</div>
+      <div>
+        <h1>ComponentForCallback {multipl()} </h1>
+      </div>
     </>
   );
 }
